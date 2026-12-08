@@ -1,9 +1,17 @@
 # Isabella Taillefer | Aspiring Network & Security Analyst and Engineer
 
 
-![Security Analyst](https://img.shields.io/badge/Focus-IT%20Security%20Analyst%20and%20Engineer-aqua)![Network Security](https://img.shields.io/badge/Focus-Network%20Security-lime)![Blue Team](https://img.shields.io/badge/Focus-Blue%20Team%20Operations-blue)
-![Security+](https://img.shields.io/badge/Cert-CompTIA%20Security%2B-red)![CCNA](https://img.shields.io/badge/Cert-Cisco%20CCNA-lightblue)![Network+](https://img.shields.io/badge/Cert-CompTIA%20Network%2B-red)![CySA+](https://img.shields.io/badge/Cert-CompTIA%20CySA%2B%20In%20Progress-orange)
-![NIST 800-53](https://img.shields.io/badge/Framework-NIST-red)![Threat Hunting](https://img.shields.io/badge/Security-Threat%20Hunting-blue)![Vulnerability Management](https://img.shields.io/badge/Security-Vulnerability%20Management-blue)![Incident Response](https://img.shields.io/badge/Security-Incident%20Response-blue)
+![Security Analyst](https://img.shields.io/badge/Focus-IT%20Security%20Analyst%20and%20Engineer-aqua)
+![Network Security](https://img.shields.io/badge/Focus-Network%20Security-lime)
+![Blue Team](https://img.shields.io/badge/Focus-Blue%20Team%20Operations-blue)
+![CySA+](https://img.shields.io/badge/Cert-CompTIA%20CySA%2B%)
+![Security+](https://img.shields.io/badge/Cert-CompTIA%20Security%2B-red)
+![CCNA](https://img.shields.io/badge/Cert-Cisco%20CCNA-lightblue)
+![Network+](https://img.shields.io/badge/Cert-CompTIA%20Network%2B-red)
+![NIST 800-53](https://img.shields.io/badge/Framework-NIST-red)
+![Threat Hunting](https://img.shields.io/badge/Security-Threat%20Hunting-blue)
+![Vulnerability Management](https://img.shields.io/badge/Security-Vulnerability%20Management-blue)
+![Incident Response](https://img.shields.io/badge/Security-Incident%20Response-blue)
 
 Security Analyst and computer science student focused on networking and security, defensive monitoring, security automation, and secure infrastructure. Hands-on experience with enterprise networking, IDS monitoring, VPN technologies, authentication security, and cybersecurity tooling. Seeking security analyst, network security, security engineering, and GovTech roles in federal civilian, DoD, and private sector environments. 
 
@@ -221,7 +229,7 @@ $\color{#7E57C2}{\textsf{Cloud Security (Azure):}}$ ![Microsoft Sentinel](https:
 - CompTIA Security+
 - Cisco Certified Network Associate (CCNA)
 - CompTIA Network+
-- *Pursuing CompTIA CySA+**
+- *CompTIA CySA+ (Acquired December 2026)*
 - *Pursuing Microsoft AZ 104**
 - *Pursuing AWS SAA**
 
