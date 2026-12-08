@@ -4,7 +4,7 @@
 ![Security Analyst](https://img.shields.io/badge/Focus-IT%20Security%20Analyst%20and%20Engineer-aqua)
 ![Network Security](https://img.shields.io/badge/Focus-Network%20Security-lime)
 ![Blue Team](https://img.shields.io/badge/Focus-Blue%20Team%20Operations-blue)
-![CySA+](https://img.shields.io/badge/Cert-CompTIA%20CySA%2B%)
+![CySA+](https://img.shields.io/badge/Cert-CompTIA%20CySA%2B-orange)
 ![Security+](https://img.shields.io/badge/Cert-CompTIA%20Security%2B-red)
 ![CCNA](https://img.shields.io/badge/Cert-Cisco%20CCNA-lightblue)
 ![Network+](https://img.shields.io/badge/Cert-CompTIA%20Network%2B-red)
